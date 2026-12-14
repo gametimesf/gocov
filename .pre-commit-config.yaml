@@ -8,7 +8,7 @@ repos:
   # ensure commit message follows conventional commit
   # https://www.conventionalcommits.org/en/v1.0.0/
   - repo: https://github.com/alessandrojcm/commitlint-pre-commit-hook
-    rev: e46582c71e18e81b19f77b5c754a6816bdd6c3f5  # frozen: v9.23.0
+    rev: e46582c71e18e81b19f77b5c754a6816bdd6c3f5  # frozen: v9.23.0  # pragma: allowlist secret
     hooks:
       - id: commitlint
         stages: [commit-msg]
